@@ -1,0 +1,47 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "b2/imgs/alvins-heating-and-cooling/1.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Outdoor heat pump unit on a stand against a brick wall, with river rock in the foreground",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/alvins-heating-and-cooling/0.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "White work van lettered Alvin's Heating & Cooling with phone numbers and a ladder on the roof rack",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/alvins-heating-and-cooling/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Air handler with sheet-metal ductwork and round pipes installed in an unfinished framed room",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "b2/imgs/alvins-heating-and-cooling/4.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Outdoor unit on a pad beside a brick chimney, with a covered line set running up the wall",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "b2/imgs/alvins-heating-and-cooling/6.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Long run of rectangular sheet-metal duct along the ceiling of a framed, insulated building",
+    "by_owner": null,
+    "author": ""
+  }
+]
